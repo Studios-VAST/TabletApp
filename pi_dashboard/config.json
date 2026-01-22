@@ -1,0 +1,17 @@
+{
+    "weather": {
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "city_name": "New York"
+    },
+    "calendar": {
+        "ics_url": "https://calendar.google.com/calendar/ical/en.usa%23holiday%40group.v.calendar.google.com/public/basic.ics"
+    },
+    "recipes": {
+        "default_url": "https://www.allrecipes.com/recipe/24002/famous-butter-chicken/",
+        "saved_urls": []
+    },
+    "ui": {
+        "theme": "dark"
+    }
+}

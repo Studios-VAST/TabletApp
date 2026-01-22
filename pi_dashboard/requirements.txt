@@ -1,0 +1,5 @@
+requests
+ics
+beautifulsoup4
+Pillow
+arrow
